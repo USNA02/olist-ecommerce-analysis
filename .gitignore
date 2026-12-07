@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.env
+*.pbix
+data/raw/*.csv
